@@ -41,6 +41,10 @@ companies:
     description: "One of Poland's largest IT and engineering services providers, with a Rzeszów branch."
   - name: "Element Zone"
     description: "Software development and comprehensive IT services."
+  - name: "SEVENEDGE"
+    url: "https://sevenedge.pl/en"
+    description: "Custom business software and AI automation on n8n for small and mid-sized companies, including production management for a precast concrete plant and time tracking for a hotel and spa."
+    location: "Krosno"
 faqs:
   - q: "What is a software house in Rzeszów?"
     a: "A software house in Rzeszów is a company that designs and builds custom software, web and mobile applications for clients. Rzeszów is a growing IT hub and the home of Asseco, Poland's largest software company."
