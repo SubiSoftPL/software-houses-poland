@@ -6,7 +6,7 @@ h1: "Best Software Houses in the Tricity (Gdańsk · Gdynia · Sopot)"
 city: "Tricity"
 city_pl: "Trójmiasto"
 description: "The best software houses in the Tricity — 10 top software development companies in Gdańsk, Gdynia and Sopot, with what they do and a link."
-updated: 2026-06-13
+updated: 2026-12-28
 intro: >
   The Tricity — Gdańsk, Gdynia and Sopot — is one of Poland's fastest-growing technology regions on
   the Baltic coast, with a strong fintech, AI and maritime-tech scene and major R&D centres. Below are
@@ -51,6 +51,10 @@ companies:
   - name: "Goyello"
     url: "https://goyello.com"
     description: "Agile web and mobile software development (an Aspire Systems company)."
+    location: "Gdańsk"
+  - name: "BondSoft"
+    url: "https://bondsoft.pl"
+    description: "Websites, online stores, CRM systems and AI automation built around the way a company works. Clients see a working prototype before they pay."
     location: "Gdańsk"
 faqs:
   - q: "What is a software house in the Tricity (Trójmiasto)?"
