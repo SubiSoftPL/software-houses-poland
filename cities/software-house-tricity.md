@@ -54,7 +54,7 @@ companies:
     location: "Gdańsk"
   - name: "BondSoft"
     url: "https://bondsoft.pl"
-    description: "Websites, online stores, CRM systems and AI automation for small and medium companies. Clients see a working prototype before they pay."
+    description: "Websites, online stores, CRM systems and AI automation built around the way a company works. Clients see a working prototype before they pay."
     location: "Gdańsk"
 faqs:
   - q: "What is a software house in the Tricity (Trójmiasto)?"
